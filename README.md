@@ -235,5 +235,5 @@ ISC
 
 ## 👤 Autor
 
-Gabriel Soares Parrião
+Gabriel Soares P.
 🔗 [GitHub](https://github.com/Gabriel-Soares-code) · 💼 [LinkedIn](https://linkedin.com/in/gabriel-s-)
