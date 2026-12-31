@@ -21,7 +21,9 @@ Acompanhar preço de passagem manualmente é inviável, e promoção boa dura ho
 - Um erro em uma rota não interrompe a verificação das demais
 - Persistência dos alertas em arquivo JSON
 
-Projeto construído durante a trilha de **Desenvolvimento Back-End e APIs** (111 etapas), aplicando na prática HTTP, Express, roteamento, variáveis de ambiente, consumo de API de terceiros, agendamento de tarefas e integração com o Telegram.
+Projeto construído durante a trilha de **Desenvolvimento Back-End e APIs** (111 etapas), aplicando na prática HTTP, Express, roteamento, variáveis de ambiente, agendamento de tarefas e integração com o Telegram.
+
+> **Sobre os preços:** a consulta é simulada. O módulo `src/services/flights.js` mantém uma tabela de preços-base por rota (`BSB-MAD`, `PMW-MAD` etc.) e devolve esse valor com uma variação aleatória — não há chamada a nenhuma API de passagens. O fluxo de alerta, a persistência e a notificação são reais; só a fonte do preço é local. Trocar a simulação por uma API real exige mudar apenas esse arquivo.
 
 ---
 
@@ -35,6 +37,7 @@ Projeto construído durante a trilha de **Desenvolvimento Back-End e APIs** (111
 | Agendamento | `setInterval` nativo |
 | Requisições HTTP | `fetch` nativo (Node 18+) e axios |
 | Configuração | dotenv |
+| Consulta de preços | Simulação local (sem API externa) |
 | Persistência | `fs` nativo + JSON |
 | Outros | better-sqlite3, cors, nodemailer *(instalados, ainda não em uso)* |
 | Desenvolvimento | nodemon |
@@ -235,5 +238,5 @@ ISC
 
 ## 👤 Autor
 
-Gabriel Soares P.
+Gabriel Soares Parrião
 🔗 [GitHub](https://github.com/Gabriel-Soares-code) · 💼 [LinkedIn](https://linkedin.com/in/gabriel-s-)
